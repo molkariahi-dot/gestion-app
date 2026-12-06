@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gestion de stock - Flask + PostgreSQL + Docker Compose
 
 ## Description
@@ -54,3 +55,6 @@ todo-app/
     ├── requirements.txt
     └── Dockerfile
 ```
+=======
+# gestion-app
+>>>>>>> 640a7834385f18c7b96751101a3dd34231aa310e
